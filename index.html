@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>下载Telegram - 安全快速的通讯应用</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0088cc 0%, #34aadc 100%);
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .logo {
+            width: 120px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .logo svg {
+            width: 60px;
+            height: 60px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        
+        .description {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            backdrop-filter: blur(5px);
+        }
+        
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .download-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .download-title {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .platforms {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .platform-btn {
+            background: rgba(255, 255, 255, 0.15);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            padding: 15px 25px;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 180px;
+            justify-content: center;
+        }
+        
+        .platform-btn:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .platform-icon {
+            font-size: 1.5rem;
+        }
+        
+        .official-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .official-link a {
+            color: #fff;
+            text-decoration: underline;
+        }
+        
+        footer {
+            margin-top: auto;
+            text-align: center;
+            padding-top: 30px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .platform-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="120" cy="120" r="120" fill="white"/>
+                    <path d="M81.229 128.772L141.063 159.528C147.619 162.355 152.833 160.275 154.362 152.618L173.511 67.1235C175.697 57.5045 169.381 52.9515 162.448 55.2625L50.8943 94.8725C41.5693 98.2125 41.5893 103.845 49.1583 105.969L70.8753 112.221L153.813 71.7515C157.567 69.7925 161.027 70.9575 158.245 73.8225L81.229 128.772Z" fill="#0088cc"/>
+                </svg>
+            </div>
+            <h1>Telegram</h1>
+            <p class="subtitle">安全、快速、免费的通讯应用</p>
+        </header>
+        
+        <section class="description">
+            <h2>为什么选择Telegram？</h2>
+            <p>Telegram是一款专注于速度和安全的即时通讯应用，它快速、简单、免费。您可以同时在多个设备上使用Telegram，消息会在所有设备上无缝同步。凭借强大的加密和自毁消息功能，您可以放心地发送任何敏感信息。</p>
+        </section>
+        
+        <section class="features">
+            <div class="feature">
+                <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+                <h3>极速体验</h3>
+                <p>Telegram是市场上最快的消息应用，连接全球分布式服务器网络。</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fas fa-lock"></i></div>
+                <h3>安全私密</h3>
+                <p>端到端加密的私密聊天和自毁消息功能，保护您的隐私。</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fas fa-cloud"></i></div>
+                <h3>云同步</h3>
+                <p>在所有设备上访问您的消息，无需担心手机丢失或更换。</p>
+            </div>
+        </section>
+        
+        <section class="download-section">
+            <h2 class="download-title">下载Telegram</h2>
+            <p>选择您的平台开始下载</p>
+            
+            <div class="platforms">
+                <a href="https://telegram.org/dl/desktop/win" class="platform-btn" target="_blank">
+                    <span class="platform-icon"><i class="fab fa-windows"></i></span>
+                    <span>Windows</span>
+                </a>
+                
+                <a href="https://telegram.org/dl/desktop/mac" class="platform-btn" target="_blank">
+                    <span class="platform-icon"><i class="fab fa-apple"></i></span>
+                    <span>macOS</span>
+                </a>
+                
+                <a href="https://telegram.org/dl/desktop/linux" class="platform-btn" target="_blank">
+                    <span class="platform-icon"><i class="fab fa-linux"></i></span>
+                    <span>Linux</span>
+                </a>
+                
+                <a href="https://telegram.org/dl/android" class="platform-btn" target="_blank">
+                    <span class="platform-icon"><i class="fab fa-android"></i></span>
+                    <span>Android</span>
+                </a>
+                
+                <a href="https://telegram.org/dl/ios" class="platform-btn" target="_blank">
+                    <span class="platform-icon"><i class="fab fa-apple"></i></span>
+                    <span>iOS</span>
+                </a>
+                
+                <a href="https://telegram.org/dl/web" class="platform-btn" target="_blank">
+                    <span class="platform-icon"><i class="fas fa-globe"></i></span>
+                    <span>Web版本</span>
+                </a>
+            </div>
+            
+            <div class="official-link">
+                <p>或访问 <a href="https://telegram.org/apps" target="_blank">Telegram官方网站</a> 获取更多下载选项</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2023 Telegram下载页面 | 此页面仅提供下载指引</p>
+        </footer>
+    </div>
+</body>
+</html>
